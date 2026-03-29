@@ -53,8 +53,11 @@ A Python-based GUI application designed to scan, analyze, and automatically fix 
 
 ## Adding Custom Color Profiles
 By default, the application maps `R03` to Adobe RGB and `R98` to sRGB. If you work with other color spaces (e.g., Display P3, ProPhoto RGB) and have their corresponding `InteropIndex` values, you can easily add them to the script.
+
 **Step 1:** Place your new `.icc` profile file into the `profiles/` directory (e.g., `DisplayP3-v4.icc`).
+
 **Step 2:** Open the main application script (`app.py` or whatever you named it) in a text editor.
+
 **Step 3:** Find the `apply_icc_profile` method. By default, the routing logic looks like this:
 ```python
 if "R03" in interop_idx_upper:
