@@ -91,4 +91,3 @@ The highly optimized `.icc` color profiles bundled/recommended with this applica
 ## License
 - The Python source code of this application is licensed under the **MIT License** - see the [LICENSE](LICENSE) file for details.
 - The bundled ICC profiles located in the `profiles/` directory are licensed under the **CC0 1.0 Universal (Public Domain Dedication)** by their original author.
-```
